@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá! Eu sou o Fábio (Fabinho) 👋
 
-<!--
-**Piitico19/Piitico19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou de Maceió/AL e estudo programação e desenvolvimento.
 
-Here are some ideas to get you started:
+## O que eu estudo e pratico
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Programação e desenvolvimento de software
+- 🎮 Modelagem 3D no Blender, com foco em personagens para games
+- 🕶️ Realidade aumentada (AR) e realidade virtual (VR)
+- 🎓 Graduação EAD na SER Educacional
+
+## O que eu busco
+
+- Oportunidades em programação e desenvolvimento, incluindo trabalho remoto
+- Aprender com projetos práticos e compartilhar o que eu construir
+
+## Como falar comigo
+
+- GitHub: [@Piitico19](https://github.com/Piitico19)
