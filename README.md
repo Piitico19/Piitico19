@@ -9,6 +9,10 @@ Sou de Maceió/AL e estudo programação e desenvolvimento.
 - 🕶️ Realidade aumentada (AR) e realidade virtual (VR)
 - 🎓 Graduação EAD na SER Educacional
 
+## Projetos
+
+- 🎲 **Jogo do número secreto** — jogo de adivinhação feito com HTML, CSS e JavaScript nos cursos de lógica de programação da Alura.
+
 ## O que eu busco
 
 - Oportunidades em programação e desenvolvimento, incluindo trabalho remoto
